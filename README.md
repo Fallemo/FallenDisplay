@@ -36,7 +36,7 @@ Other sizes (5", 6.67", 10.26") and HID-based screens are not supported yet. If 
 
 Requirements: Windows 10 / 11 64-bit with the Microsoft Edge WebView2 Runtime (already part of Windows 11). The exe includes .NET, nothing else to install.
 
-**CPU temperature:** Windows only gives it to programs running as administrator, through the free signed [PawnIO](https://pawnio.eu) driver. Turn on **Settings → Run as administrator** (and install PawnIO if you don't have it). Everything else works without it.
+**CPU temperature:** Windows only gives it to programs running as administrator, through the free signed [PawnIO](https://pawnio.eu) driver. Turn on **Settings → Run as administrator**; if PawnIO is missing, FallenDisplay offers to install it from the official source (winget, or the author's GitHub release with the digital signature checked). Everything else works without it.
 
 ## Make your own theme
 
@@ -58,6 +58,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.2.1** — PawnIO installs automatically (official source, signature verified) when the CPU temperature needs it.
 - **0.2.0** — first public version: rotation wizard, 4 themes, sensors, custom HTML themes, brightness, administrator mode for the CPU temperature, start with Windows, in-app updates.
 
 ## License
