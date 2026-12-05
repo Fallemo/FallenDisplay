@@ -5,8 +5,12 @@
 ![FallenDisplay](screenshots/app.png)
 
 - **Setup wizard for any mounting:** on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
-- **8 built-in themes:** Weather (the sky outside, animated), Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
-- **Real sensors** through LibreHardwareMonitor: CPU / GPU temperature, load, clock, power, fan, VRAM, RAM, network.
+- **16 built-in themes:** Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
+- **Now playing:** cover art, title, artist and progress from Spotify, YouTube in a browser or any player that shows up in the Windows volume flyout.
+- **Turns itself off** when the monitor turns off or the PC sleeps (optionally on Win+L too), and back on after.
+- **Your frame rate:** Auto (what each theme needs) or a fixed 10 / 15 / 20 / 30 frames per second.
+- **Themes per app:** pick a theme for a game or program; the screen switches to it while that program runs.
+- **Real sensors** through LibreHardwareMonitor: CPU / GPU temperature, load, clock, power, fan, VRAM, RAM, network, motherboard fans and temperature, SSD temperatures.
 - **Your own themes in HTML/CSS:** a theme is a folder with a `theme.html` of 1920×462. Add `data-fd="cpu.temp"` to any element and it shows the value; bars and rings get a CSS variable. Animations, SVG, images, fonts and video all work. A guide is included.
 - **Brightness** slider, start with Windows (in the tray), optional administrator mode for the CPU temperature (one Windows prompt, then it starts by itself).
 - **Updates itself** from this page: it checks every few hours and installs with one click (SHA-256 verified).
@@ -20,6 +24,10 @@
 | ![Neon](screenshots/theme-neon.png) | ![Synthwave](screenshots/theme-synthwave.png) |
 | ![Dashboard](screenshots/theme-bord.png) | ![Terminal](screenshots/theme-terminal.png) |
 | ![Graphs](screenshots/theme-grafice.png) | ![Aurora](screenshots/theme-aurora.png) |
+| ![Now playing](screenshots/theme-muzica.png) | ![Heat map](screenshots/theme-harta.png) |
+| ![Aquarium](screenshots/theme-acvariu.png) | ![Cyberpunk](screenshots/theme-cyberpunk.png) |
+| ![Space](screenshots/theme-spatiu.png) | ![Matrix](screenshots/theme-matrix.png) |
+| ![Flip clock](screenshots/theme-flip.png) | ![Racing](screenshots/theme-curse.png) |
 | ![Minimal](screenshots/theme-minimal.png) | |
 
 **Weather** shows the real sky where you are: sun, clouds, rain, drizzle, snow, fog and thunderstorms with lightning, by day and by night, plus the next 8 hours. Forecast from [Open-Meteo](https://open-meteo.com) (free, no account), every 10 minutes; pick your city in **Settings → Weather** or leave it automatic (approximate location from your connection via ipwho.is). Nothing is requested online for the weather while another theme is active.
@@ -63,6 +71,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.4.0** — 8 new themes (Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map), auto-off with the monitor / sleep (optionally lock), frame rate in Settings, GPU fans in the heat map, themes per app, motherboard fans + SSD temperatures, Terminal shows your own user@computer and uptime.
 - **0.3.0** — Weather theme (animated real sky + 8-hour forecast), Synthwave, Terminal and Dashboard themes; theme animations limited to the frames actually sent and a per-theme frame rate, so much lower GPU and CPU use.
 - **0.2.1** — PawnIO installs automatically (official source, signature verified) when the CPU temperature needs it.
 - **0.2.0** — first public version: rotation wizard, 4 themes, sensors, custom HTML themes, brightness, administrator mode for the CPU temperature, start with Windows, in-app updates.
