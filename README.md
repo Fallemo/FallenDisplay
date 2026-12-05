@@ -1,0 +1,67 @@
+# FallenDisplay
+
+**A small, good-looking Windows app for the 9.16" USB case screen (1920×462)** sold as *Jungle Leopard Display* and under other brands. It replaces the bulky original software with clean themes that show CPU and GPU temperatures, load, power, RAM, network and a clock — and anyone can make their own themes in plain HTML/CSS.
+
+![FallenDisplay](screenshots/app.png)
+
+- **Setup wizard for any mounting:** on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
+- **4 built-in themes:** Neon, Minimal, Graphs (last minute of history) and Aurora. Switch live from the window or the tray.
+- **Real sensors** through LibreHardwareMonitor: CPU / GPU temperature, load, clock, power, fan, VRAM, RAM, network.
+- **Your own themes in HTML/CSS:** a theme is a folder with a `theme.html` of 1920×462. Add `data-fd="cpu.temp"` to any element and it shows the value; bars and rings get a CSS variable. Animations, SVG, images, fonts and video all work. A guide is included.
+- **Brightness** slider, start with Windows (in the tray), optional administrator mode for the CPU temperature (one Windows prompt, then it starts by itself).
+- **Updates itself** from this page: it checks every few hours and installs with one click (SHA-256 verified).
+- Romanian and English UI. No installer, no account, no telemetry. About 3% CPU on a 16-core PC.
+
+## Themes
+
+| | |
+|---|---|
+| ![Neon](screenshots/theme-neon.png) | ![Minimal](screenshots/theme-minimal.png) |
+| ![Graphs](screenshots/theme-grafice.png) | ![Aurora](screenshots/theme-aurora.png) |
+
+## Supported screens
+
+| Status | Screen |
+|---|---|
+| **Verified** | Jungle Leopard 9.16" secondary LCD, 1920×462, USB (internal 9-pin header or Type-C), controller VID `33C3` PID `7788`, firmware 2.2 (model D215-FL7707N-9.16inch-hor) |
+| Should work, untested | Other 9.16" screens that show up as a USB serial device with VID `33C3` and PID `7788` / `7792` (the same controller is sold under several brands), including newer firmware versions |
+
+Other sizes (5", 6.67", 10.26") and HID-based screens are not supported yet. If you have one, open an issue with the log (**Settings → Log**).
+
+## Download and start
+
+1. Download `FallenDisplay-vX.Y.Z.zip` from [Releases](https://github.com/Fallemo/FallenDisplay/releases) and unzip it into a folder of your own (e.g. `C:\Users\<you>\Apps\FallenDisplay`).
+2. **Close the original software** (Jungle Leopard Display) — only one program can talk to the screen.
+3. Run `FallenDisplay.exe`. A test image appears on the case screen; confirm the rotation.
+
+Requirements: Windows 10 / 11 64-bit with the Microsoft Edge WebView2 Runtime (already part of Windows 11). The exe includes .NET, nothing else to install.
+
+**CPU temperature:** Windows only gives it to programs running as administrator, through the free signed [PawnIO](https://pawnio.eu) driver. Turn on **Settings → Run as administrator** (and install PawnIO if you don't have it). Everything else works without it.
+
+## Make your own theme
+
+Open **themes folder** in the app (`%APPDATA%\FallenDisplay\themes`), copy a theme folder, rename it and edit `theme.html`:
+
+```html
+<script src="../fd.js"></script>
+<div class="big"><span data-fd="cpu.temp"></span>°</div>
+<div class="bar" data-fd-bar="gpu.load"><i></i></div>   <!-- gets --p from 0 to 1 -->
+<span data-fd="time"></span>
+<style> .bar i { display:block; height:8px; width: calc(var(--p) * 100%); background:#4af; } </style>
+```
+
+Open `theme.html` directly in a browser to see it with moving test values, then click **Reload themes** in the app. The full list of values and the JavaScript helpers (`FD.on`, `FD.history`, `FD.spark`) are in `HOW-TO-MAKE-A-THEME.txt` next to the themes.
+
+## How it works
+
+The screen is a USB serial device that only shows JPEG images; the original app renders its themes in a hidden browser and streams them. FallenDisplay does the same with a hidden WebView2: it renders the theme, captures it, rotates and compresses it, and sends it about 20 times per second. The screen's firmware and storage are never touched — no firmware update, no uploads.
+
+## Version history
+
+- **0.2.0** — first public version: rotation wizard, 4 themes, sensors, custom HTML themes, brightness, administrator mode for the CPU temperature, start with Windows, in-app updates.
+
+## License
+
+Free for personal, non-commercial use; see [LICENSE](LICENSE). The theme files are yours to copy, change and share. FallenDisplay is not affiliated with Jungle Leopard or any display manufacturer.
+
+*Keywords: Jungle Leopard Display alternative, 9.16 inch secondary screen, 1920x462 PC case LCD, temperature display software, AIDA64 sensor panel alternative, USB 33C3:7788.*

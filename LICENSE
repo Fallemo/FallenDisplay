@@ -1,0 +1,30 @@
+FallenDisplay - Copyright (c) 2026 Fallen. All rights reserved.
+
+The compiled application distributed in the Releases section of this repository
+(the "Software") is provided free of charge for personal, non-commercial use and
+testing.
+
+Without prior written permission from the author you may NOT:
+  - redistribute the Software, in whole or in part, or host it elsewhere;
+  - modify, decompile or reverse engineer the Software;
+  - use the Software for commercial purposes.
+
+The source code of the Software is not published and is not licensed to you.
+The theme files the Software writes to %APPDATA%\FallenDisplay\themes (HTML, CSS,
+JavaScript) may be freely copied, changed and shared to make your own themes.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE USE OF THE
+SOFTWARE. The Software sends images and commands to your display hardware; you
+use it at your own risk.
+
+Third-party components:
+  - LibreHardwareMonitorLib (Mozilla Public License 2.0,
+    https://github.com/LibreHardwareMonitor/LibreHardwareMonitor).
+  - Microsoft Edge WebView2 SDK (Microsoft, BSD-style license).
+  - .NET runtime (MIT license, Copyright (c) .NET Foundation and Contributors).
+
+All product names and trademarks belong to their respective owners. FallenDisplay
+is not affiliated with Jungle Leopard or any display manufacturer.
