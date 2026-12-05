@@ -5,19 +5,24 @@
 ![FallenDisplay](screenshots/app.png)
 
 - **Setup wizard for any mounting:** on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
-- **4 built-in themes:** Neon, Minimal, Graphs (last minute of history) and Aurora. Switch live from the window or the tray.
+- **8 built-in themes:** Weather (the sky outside, animated), Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
 - **Real sensors** through LibreHardwareMonitor: CPU / GPU temperature, load, clock, power, fan, VRAM, RAM, network.
 - **Your own themes in HTML/CSS:** a theme is a folder with a `theme.html` of 1920×462. Add `data-fd="cpu.temp"` to any element and it shows the value; bars and rings get a CSS variable. Animations, SVG, images, fonts and video all work. A guide is included.
 - **Brightness** slider, start with Windows (in the tray), optional administrator mode for the CPU temperature (one Windows prompt, then it starts by itself).
 - **Updates itself** from this page: it checks every few hours and installs with one click (SHA-256 verified).
-- Romanian and English UI. No installer, no account, no telemetry. About 3% CPU on a 16-core PC.
+- Romanian and English UI. No installer, no account, no telemetry. About 3% CPU and 1-2% GPU on a 16-core PC with an RTX 4090.
 
 ## Themes
 
 | | |
 |---|---|
-| ![Neon](screenshots/theme-neon.png) | ![Minimal](screenshots/theme-minimal.png) |
+| ![Weather, rain](screenshots/theme-meteo-rain.png) | ![Weather, snow](screenshots/theme-meteo-snow.png) |
+| ![Neon](screenshots/theme-neon.png) | ![Synthwave](screenshots/theme-synthwave.png) |
+| ![Dashboard](screenshots/theme-bord.png) | ![Terminal](screenshots/theme-terminal.png) |
 | ![Graphs](screenshots/theme-grafice.png) | ![Aurora](screenshots/theme-aurora.png) |
+| ![Minimal](screenshots/theme-minimal.png) | |
+
+**Weather** shows the real sky where you are: sun, clouds, rain, drizzle, snow, fog and thunderstorms with lightning, by day and by night, plus the next 8 hours. Forecast from [Open-Meteo](https://open-meteo.com) (free, no account), every 10 minutes; pick your city in **Settings → Weather** or leave it automatic (approximate location from your connection via ipwho.is). Nothing is requested online for the weather while another theme is active.
 
 ## Supported screens
 
@@ -58,6 +63,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.3.0** — Weather theme (animated real sky + 8-hour forecast), Synthwave, Terminal and Dashboard themes; theme animations limited to the frames actually sent and a per-theme frame rate, so much lower GPU and CPU use.
 - **0.2.1** — PawnIO installs automatically (official source, signature verified) when the CPU temperature needs it.
 - **0.2.0** — first public version: rotation wizard, 4 themes, sensors, custom HTML themes, brightness, administrator mode for the CPU temperature, start with Windows, in-app updates.
 
