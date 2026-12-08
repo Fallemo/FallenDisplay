@@ -5,7 +5,7 @@
 ![FallenDisplay](screenshots/app.png)
 
 - **Setup wizard for any mounting:** on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
-- **16 built-in themes:** Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
+- **24 built-in themes**, including 8 for Christmas and New Year (Baubles, Fireplace, Santa's sleigh, Frosted window, Christmas tree, Presents, Gingerbread, New Year countdown), Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
 - **Now playing:** cover art, title, artist and progress from Spotify, YouTube in a browser or any player that shows up in the Windows volume flyout.
 - **Turns itself off** when the monitor turns off or the PC sleeps (optionally on Win+L too), and back on after.
 - **Your frame rate:** Auto (what each theme needs) or a fixed 10 / 15 / 20 / 30 frames per second.
@@ -20,7 +20,11 @@
 
 | | |
 |---|---|
-| ![Weather, rain](screenshots/theme-meteo-rain.png) | ![Weather, snow](screenshots/theme-meteo-snow.png) |
+| ![Baubles](screenshots/theme-globuri.png) | ![Fireplace](screenshots/theme-semineu.png) |
+| ![Santa's sleigh](screenshots/theme-sanie.png) | ![Frosted window](screenshots/theme-fereastra.png) |
+| ![Christmas tree](screenshots/theme-brad.png) | ![Presents](screenshots/theme-cadouri.png) |
+| ![Gingerbread](screenshots/theme-turta.png) | ![New Year](screenshots/theme-revelion.png) |
+| ![Weather, snow](screenshots/theme-meteo-snow.png) | ![Weather, rain](screenshots/theme-meteo-rain.png) |
 | ![Neon](screenshots/theme-neon.png) | ![Synthwave](screenshots/theme-synthwave.png) |
 | ![Dashboard](screenshots/theme-bord.png) | ![Terminal](screenshots/theme-terminal.png) |
 | ![Graphs](screenshots/theme-grafice.png) | ![Aurora](screenshots/theme-aurora.png) |
@@ -71,6 +75,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.4.1** — 8 Christmas and New Year themes: Baubles, Fireplace, Santa's sleigh, Frosted window, Christmas tree, Presents, Gingerbread, New Year countdown with fireworks.
 - **0.4.0** — 8 new themes (Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map), auto-off with the monitor / sleep (optionally lock), frame rate in Settings, GPU fans in the heat map, themes per app, motherboard fans + SSD temperatures, Terminal shows your own user@computer and uptime.
 - **0.3.0** — Weather theme (animated real sky + 8-hour forecast), Synthwave, Terminal and Dashboard themes; theme animations limited to the frames actually sent and a per-theme frame rate, so much lower GPU and CPU use.
 - **0.2.1** — PawnIO installs automatically (official source, signature verified) when the CPU temperature needs it.
