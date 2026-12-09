@@ -1,6 +1,6 @@
 # FallenDisplay
 
-**A small, good-looking Windows app for the 9.16" USB case screen (1920×462)** sold as *Jungle Leopard Display* and under other brands. It replaces the bulky original software with clean themes that show CPU and GPU temperatures, load, power, RAM, network and a clock — and anyone can make their own themes in plain HTML/CSS.
+**A small, good-looking Windows app for PC case sensor screens:** the 9.16" USB case screen (1920×462) sold as *Jungle Leopard Display* and under other brands, and 7" USB / DisplayLink screens (800×480) that Windows sees as a monitor. It replaces the bulky original software with clean themes that show CPU and GPU temperatures, load, power, RAM, network and a clock — and anyone can make their own themes in plain HTML/CSS.
 
 ![FallenDisplay](screenshots/app.png)
 
@@ -15,6 +15,14 @@
 - **Brightness** slider, start with Windows (in the tray), optional administrator mode for the CPU temperature (one Windows prompt, then it starts by itself).
 - **Updates itself** from this page: it checks every few hours and installs with one click (SHA-256 verified).
 - Romanian and English UI. No installer, no account, no telemetry. About 3% CPU and 1-2% GPU on a 16-core PC with an RTX 4090.
+
+## 7" USB / DisplayLink screens
+
+Some sensor screens are really a small USB monitor (DisplayLink and similar): Windows shows them as a second or third display, e.g. a 7" HSD070IDW1 panel at 800×480. FallenDisplay recognizes them (small, not the main monitor), asks once whether to use them, and fills that screen with a theme in its own window — no capture or USB protocol needed. Pick or change it in **Settings → Screens**. If you have both kinds of screens, each shows its own theme.
+
+Every theme also comes in an 800×480 version — 25 in total, including **Performance** (GPU load, VRAM and power, CPU load and power, RAM, big and readable) made for these screens.
+
+![7" screen tab](screenshots/app-panel.png)
 
 ## Themes
 
@@ -41,6 +49,7 @@
 | Status | Screen |
 |---|---|
 | **Verified** | Jungle Leopard 9.16" secondary LCD, 1920×462, USB (internal 9-pin header or Type-C), controller VID `33C3` PID `7788`, firmware 2.2 (model D215-FL7707N-9.16inch-hor) |
+| **Supported, tested in simulation** | 7" USB monitors (DisplayLink and similar) that Windows shows as an extra display, e.g. HSD070IDW1 800×480 — any small non-primary monitor can be chosen |
 | Should work, untested | Other 9.16" screens that show up as a USB serial device with VID `33C3` and PID `7788` / `7792` (the same controller is sold under several brands), including newer firmware versions |
 
 Other sizes (5", 6.67", 10.26") and HID-based screens are not supported yet. If you have one, open an issue with the log (**Settings → Log**).
@@ -75,6 +84,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.5.0** — 7" USB / DisplayLink screens (shown by Windows as a monitor): detection, a full-screen theme window, 25 themes for 800×480; both kinds of screens can run at the same time.
 - **0.4.1** — 8 Christmas and New Year themes: Baubles, Fireplace, Santa's sleigh, Frosted window, Christmas tree, Presents, Gingerbread, New Year countdown with fireworks.
 - **0.4.0** — 8 new themes (Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map), auto-off with the monitor / sleep (optionally lock), frame rate in Settings, GPU fans in the heat map, themes per app, motherboard fans + SSD temperatures, Terminal shows your own user@computer and uptime.
 - **0.3.0** — Weather theme (animated real sky + 8-hour forecast), Synthwave, Terminal and Dashboard themes; theme animations limited to the frames actually sent and a per-theme frame rate, so much lower GPU and CPU use.
