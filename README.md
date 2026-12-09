@@ -10,6 +10,7 @@
 - **Turns itself off** when the monitor turns off or the PC sleeps (optionally on Win+L too), and back on after.
 - **Your frame rate:** Auto (what each theme needs) or a fixed 10 / 15 / 20 / 30 frames per second.
 - **Themes per app:** pick a theme for a game or program; the screen switches to it while that program runs.
+- **Game FPS** with 1% low and frame time: measured by FallenDisplay itself (DirectX 9-12 games, the same events PresentMon uses) or read from RivaTuner when it runs. Shown in the Performance theme.
 - **Real sensors** through LibreHardwareMonitor: CPU / GPU temperature, load, clock, power, fan, VRAM, RAM, network, motherboard fans and temperature, SSD temperatures.
 - **Your own themes in HTML/CSS:** a theme is a folder with a `theme.html` of 1920×462. Add `data-fd="cpu.temp"` to any element and it shows the value; bars and rings get a CSS variable. Animations, SVG, images, fonts and video all work. A guide is included.
 - **Brightness** slider, start with Windows (in the tray), optional administrator mode for the CPU temperature (one Windows prompt, then it starts by itself).
@@ -28,7 +29,8 @@ Every theme also comes in an 800×480 version — 25 in total, including **Perfo
 
 | | |
 |---|---|
-| ![Baubles](screenshots/theme-globuri.png) | ![Fireplace](screenshots/theme-semineu.png) |
+| ![Performance](screenshots/theme-performanta.png) | ![Baubles](screenshots/theme-globuri.png) |
+| ![Fireplace](screenshots/theme-semineu.png) | |
 | ![Santa's sleigh](screenshots/theme-sanie.png) | ![Frosted window](screenshots/theme-fereastra.png) |
 | ![Christmas tree](screenshots/theme-brad.png) | ![Presents](screenshots/theme-cadouri.png) |
 | ![Gingerbread](screenshots/theme-turta.png) | ![New Year](screenshots/theme-revelion.png) |
@@ -84,6 +86,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.5.1** — game FPS (own ETW measurement or RivaTuner), Performance theme for the 9.16" screen and FPS in both versions, 7" tab fix.
 - **0.5.0** — 7" USB / DisplayLink screens (shown by Windows as a monitor): detection, a full-screen theme window, 25 themes for 800×480; both kinds of screens can run at the same time.
 - **0.4.1** — 8 Christmas and New Year themes: Baubles, Fireplace, Santa's sleigh, Frosted window, Christmas tree, Presents, Gingerbread, New Year countdown with fireworks.
 - **0.4.0** — 8 new themes (Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map), auto-off with the monitor / sleep (optionally lock), frame rate in Settings, GPU fans in the heat map, themes per app, motherboard fans + SSD temperatures, Terminal shows your own user@computer and uptime.
