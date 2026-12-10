@@ -4,7 +4,7 @@
 
 ![FallenDisplay](screenshots/app.png)
 
-- **Setup wizard for any mounting:** on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
+- **Setup wizard for any mounting** — horizontal or vertical: on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
 - **24 built-in themes**, including 8 for Christmas and New Year (Baubles, Fireplace, Santa's sleigh, Frosted window, Christmas tree, Presents, Gingerbread, New Year countdown), Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
 - **Now playing:** cover art, title, artist and progress from Spotify, YouTube in a browser or any player that shows up in the Windows volume flyout.
 - **Turns itself off** when the monitor turns off or the PC sleeps (optionally on Win+L too), and back on after.
@@ -86,6 +86,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.5.2** — themes per app switch both screens, each to its own version of the theme; the 9.16" screen can be mounted vertically (vertical test image and themes: Minimal, Performance).
 - **0.5.1** — game FPS (own ETW measurement or RivaTuner), Performance theme for the 9.16" screen and FPS in both versions, 7" tab fix.
 - **0.5.0** — 7" USB / DisplayLink screens (shown by Windows as a monitor): detection, a full-screen theme window, 25 themes for 800×480; both kinds of screens can run at the same time.
 - **0.4.1** — 8 Christmas and New Year themes: Baubles, Fireplace, Santa's sleigh, Frosted window, Christmas tree, Presents, Gingerbread, New Year countdown with fireworks.
