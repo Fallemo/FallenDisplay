@@ -86,6 +86,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.5.4** — further pipeline optimizations: reused capture/encode/serial buffers (no per-frame allocations), single-pass rotation + brightness (<1 ms), identical frames skipped even while the preview window is open, no background theme disk scans when no app rules are configured, lighter theme clock updates, and a minor GDI leak fix in the rotation test pattern.
 - **0.5.3** — fix: the monitor can sleep / show the screensaver again while FallenDisplay runs (the WebView2 capture held a "Capturing" display request); capture is now ~4x faster; measured optimization of the whole pipeline: about half the CPU (theme animations no longer redrawn at the monitor's refresh rate, Nvidia read through NVML, identical frames skipped), and the frame rate you set is the one you get.
 - **0.5.2** — themes per app switch both screens, each to its own version of the theme; the 9.16" screen can be mounted vertically (vertical test image and themes: Minimal, Performance).
 - **0.5.1** — game FPS (own ETW measurement or RivaTuner), Performance theme for the 9.16" screen and FPS in both versions, 7" tab fix.
