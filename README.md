@@ -86,6 +86,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.5.8** — fix: hardware-accelerated desktop apps (Telegram, WhatsApp, Discord, Slack, Teams, browsers, video players, game launchers like Steam/Epic/Battle.net, and Windows apps) are no longer treated as games by the FPS counter or automatic game detection.
 - **0.5.7** — **Auto-switch theme in games** (**Settings → Themes per app**): automatically detects fullscreen and borderless games (Steam, Epic, Xbox, GOG, Riot, EA, Ubisoft, Battle.net, or 3D GPU apps), switches all screens to your chosen gaming theme (default: **Performance 2**), ignores browsers and video players, stays steady on Alt+Tab, and switches back when the game exits. Manual rules take priority.
 - **0.5.6** — **Settings → Themes per app:** the app picker dropdown now refreshes live every time it opens, detects user apps even when minimized to tray or rendered via helper processes (e.g. `steam.exe`) while filtering out Windows services/helpers, and adds a `…` browse button to pick any `.exe` file directly.
 - **0.5.5** — new theme **Performance 2** (wide 1920×462, 7" 800×480, and vertical 462×1920): same clean layout as Performance, with 1.5–2 minute history graphs instead of static bars, min–max range on each card, and dynamic load/temperature/FPS coloring (suggested by myx); fixed the **Flip clock** theme where the top half of flipped digits stayed stuck on the previous digit.
