@@ -86,6 +86,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.5.9** — fixes: frame rate and language changes reach the 7" screen too; a language change in Settings is no longer lost when toggling administrator mode; weather switches units right away; more robust FPS measuring start/stop; PawnIO installer locked between signature check and install.
 - **0.5.8** — fix: hardware-accelerated desktop apps (Telegram, WhatsApp, Discord, Slack, Teams, browsers, video players, game launchers like Steam/Epic/Battle.net, and Windows apps) are no longer treated as games by the FPS counter or automatic game detection.
 - **0.5.7** — **Auto-switch theme in games** (**Settings → Themes per app**): automatically detects fullscreen and borderless games (Steam, Epic, Xbox, GOG, Riot, EA, Ubisoft, Battle.net, or 3D GPU apps), switches all screens to your chosen gaming theme (default: **Performance 2**), ignores browsers and video players, stays steady on Alt+Tab, and switches back when the game exits. Manual rules take priority.
 - **0.5.6** — **Settings → Themes per app:** the app picker dropdown now refreshes live every time it opens, detects user apps even when minimized to tray or rendered via helper processes (e.g. `steam.exe`) while filtering out Windows services/helpers, and adds a `…` browse button to pick any `.exe` file directly.
