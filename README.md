@@ -5,7 +5,7 @@
 ![FallenDisplay](screenshots/app.png)
 
 - **Setup wizard for any mounting** — horizontal or vertical: on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
-- **24 built-in themes**, including 8 for Christmas and New Year (Baubles, Fireplace, Santa's sleigh, Frosted window, Christmas tree, Presents, Gingerbread, New Year countdown), Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
+- **31 built-in themes** grouped by category (**Gaming**, **Casual**, **Holidays**, **Custom**) plus one-click **+ Import theme** (`.zip` or `theme.html`): **Diablo IV**, **GTA VI: Vice City**, **Guild Wars 2: Tyria**, **GW2 Live Companion**, **Lineage 2**, **Lineage 2: Aden**, **Performance**, **Performance 2**, 8 Christmas & New Year themes, Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
 - **Now playing:** cover art, title, artist and progress from Spotify, YouTube in a browser or any player that shows up in the Windows volume flyout.
 - **Turns itself off** when the monitor turns off or the PC sleeps (optionally on Win+L too), and back on after.
 - **Your frame rate:** Auto (what each theme needs) or a fixed 10 / 15 / 20 / 30 frames per second.
@@ -29,6 +29,7 @@ Every theme also comes in an 800×480 version — 25 in total, including **Perfo
 
 | | |
 |---|---|
+| ![Diablo IV](screenshots/theme-diablo4.png) | ![GTA VI: Vice City](screenshots/theme-gta6.png) |
 | ![Performance](screenshots/theme-performanta.png) | ![Performance 2](screenshots/theme-performanta2.png) |
 | ![Fireplace](screenshots/theme-semineu.png) | ![Baubles](screenshots/theme-globuri.png) |
 | ![Santa's sleigh](screenshots/theme-sanie.png) | ![Frosted window](screenshots/theme-fereastra.png) |
@@ -86,6 +87,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.6.0** — **Theme categories & one-click theme import** (**All**, **Gaming**, **Casual**, **Holidays**, **Custom** + **+ Import theme** for `.zip` or `theme.html`); **6 new Gaming themes** (**Diablo IV**, **GTA VI: Vice City**, **Guild Wars 2: Tyria**, **GW2 Live Companion**, **Lineage 2**, **Lineage 2: Aden**); **Heat map** now displays all connected SSDs / HDDs individually.
 - **0.5.9** — fixes: frame rate and language changes reach the 7" screen too; a language change in Settings is no longer lost when toggling administrator mode; weather switches units right away; more robust FPS measuring start/stop; PawnIO installer locked between signature check and install.
 - **0.5.8** — fix: hardware-accelerated desktop apps (Telegram, WhatsApp, Discord, Slack, Teams, browsers, video players, game launchers like Steam/Epic/Battle.net, and Windows apps) are no longer treated as games by the FPS counter or automatic game detection.
 - **0.5.7** — **Auto-switch theme in games** (**Settings → Themes per app**): automatically detects fullscreen and borderless games (Steam, Epic, Xbox, GOG, Riot, EA, Ubisoft, Battle.net, or 3D GPU apps), switches all screens to your chosen gaming theme (default: **Performance 2**), ignores browsers and video players, stays steady on Alt+Tab, and switches back when the game exits. Manual rules take priority.
