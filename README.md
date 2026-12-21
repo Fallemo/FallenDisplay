@@ -87,6 +87,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.6.1** — fix: CPU clock frequency (`cpu.clock` / `cpu.clock.avg`) is now read properly on Intel processors (`P-Core #` / `E-Core #` on 12th–14th Gen & Core Ultra hybrid CPUs, and `CPU Core #` on classic Intel CPUs), instead of showing `-- GHz`.
 - **0.6.0** — **Theme categories & one-click theme import** (**All**, **Gaming**, **Casual**, **Holidays**, **Custom** + **+ Import theme** for `.zip` or `theme.html`); **6 new Gaming themes** (**Diablo IV**, **GTA VI: Vice City**, **Guild Wars 2: Tyria**, **GW2 Live Companion**, **Lineage 2**, **Lineage 2: Aden**); **Heat map** now displays all connected SSDs / HDDs individually.
 - **0.5.9** — fixes: frame rate and language changes reach the 7" screen too; a language change in Settings is no longer lost when toggling administrator mode; weather switches units right away; more robust FPS measuring start/stop; PawnIO installer locked between signature check and install.
 - **0.5.8** — fix: hardware-accelerated desktop apps (Telegram, WhatsApp, Discord, Slack, Teams, browsers, video players, game launchers like Steam/Epic/Battle.net, and Windows apps) are no longer treated as games by the FPS counter or automatic game detection.
