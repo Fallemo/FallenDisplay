@@ -5,7 +5,7 @@
 ![FallenDisplay](screenshots/app.png)
 
 - **Setup wizard for any mounting** — horizontal or vertical: on the first connection a test image appears on the screen and the app asks *"Does it look right?"*. Pick 0° / 90° / 180° / 270° until it does.
-- **31 built-in themes** grouped by category (**Gaming**, **Casual**, **Holidays**, **Custom**) plus one-click **+ Import theme** (`.zip` or `theme.html`): **Diablo IV**, **GTA VI: Vice City**, **Guild Wars 2: Tyria**, **GW2 Live Companion**, **Lineage 2**, **Lineage 2: Aden**, **Performance**, **Performance 2**, 8 Christmas & New Year themes, Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
+- **32 built-in themes** grouped by category (**Gaming**, **Casual**, **Holidays**, **Custom**) plus one-click **+ Import theme** (`.zip` or `theme.html`): **Line Zero** (ray-traced subway control post that reacts to your sensors), **Diablo IV**, **GTA VI: Vice City**, **Guild Wars 2: Tyria**, **GW2 Live Companion**, **Lineage 2**, **Lineage 2: Aden**, **Performance**, **Performance 2**, 8 Christmas & New Year themes, Weather (the sky outside, animated), Now playing, Aquarium, Matrix, Space, Cyberpunk, Flip clock, Racing, Heat map, Neon, Minimal, Graphs, Aurora, Synthwave, Terminal and Dashboard. Switch live from the window or the tray.
 - **Now playing:** cover art, title, artist and progress from Spotify, YouTube in a browser or any player that shows up in the Windows volume flyout.
 - **Turns itself off** when the monitor turns off or the PC sleeps (optionally on Win+L too), and back on after.
 - **Your frame rate:** Auto (what each theme needs) or a fixed 10 / 15 / 20 / 30 frames per second.
@@ -29,6 +29,7 @@ Every theme also comes in an 800×480 version — 25 in total, including **Perfo
 
 | | |
 |---|---|
+| ![Line Zero](screenshots/theme-linia-zero.png) | ![Line Zero, in games](screenshots/theme-linia-zero-tunnel.png) |
 | ![Diablo IV](screenshots/theme-diablo4.png) | ![GTA VI: Vice City](screenshots/theme-gta6.png) |
 | ![Performance](screenshots/theme-performanta.png) | ![Performance 2](screenshots/theme-performanta2.png) |
 | ![Fireplace](screenshots/theme-semineu.png) | ![Baubles](screenshots/theme-globuri.png) |
@@ -87,6 +88,7 @@ The screen is a USB serial device that only shows JPEG images; the original app 
 
 ## Version history
 
+- **0.6.2** — new theme for 9.16" and 7" screens: **Line Zero**, a control post in an abandoned subway with ray-traced lighting mixed live from your sensors (gauges, tube clock, a passing train, a red beacon when it overheats); in games it switches to the tunnel, with your FPS.
 - **0.6.1** — fix: CPU clock frequency (`cpu.clock` / `cpu.clock.avg`) is now read properly on Intel processors (`P-Core #` / `E-Core #` on 12th–14th Gen & Core Ultra hybrid CPUs, and `CPU Core #` on classic Intel CPUs), instead of showing `-- GHz`.
 - **0.6.0** — **Theme categories & one-click theme import** (**All**, **Gaming**, **Casual**, **Holidays**, **Custom** + **+ Import theme** for `.zip` or `theme.html`); **6 new Gaming themes** (**Diablo IV**, **GTA VI: Vice City**, **Guild Wars 2: Tyria**, **GW2 Live Companion**, **Lineage 2**, **Lineage 2: Aden**); **Heat map** now displays all connected SSDs / HDDs individually.
 - **0.5.9** — fixes: frame rate and language changes reach the 7" screen too; a language change in Settings is no longer lost when toggling administrator mode; weather switches units right away; more robust FPS measuring start/stop; PawnIO installer locked between signature check and install.
